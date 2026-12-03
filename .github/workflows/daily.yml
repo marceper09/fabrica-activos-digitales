@@ -1,0 +1,36 @@
+name: daily-noncommercial-scout
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+    inputs:
+      refresh_dataset:
+        description: Refresh the licensed 4,799-row source snapshot
+        type: boolean
+        required: false
+        default: false
+  schedule:
+    - cron: '23 7 * * *'
+permissions:
+  contents: read
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    concurrency:
+      group: daily-noncommercial-scout
+      cancel-in-progress: true
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python -m unittest discover -s tests -v
+      - name: Daily monitored run
+        run: python -m agents.daily_runner
+      - name: Full licensed-source refresh (manual only)
+        if: github.event_name == 'workflow_dispatch' && inputs.refresh_dataset
+        run: python -m agents.public_reconstructor --max-rows 5000
+      - name: Build local review prototype (manual refresh only)
+        if: github.event_name == 'workflow_dispatch' && inputs.refresh_dataset
+        run: python -m agents.software_factory

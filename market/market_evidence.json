@@ -1,0 +1,119 @@
+{
+  "research_date": "2026-12-02",
+  "candidate": "World Bank Group corporate procurement award intelligence for specialist suppliers",
+  "status": "validation_only_no_commercial_viability_proven",
+  "buyer_problem_evidence": [
+    {
+      "kind": "user_generated_pain_signal",
+      "observed": "A supplier/community user says tender intelligence sites feel expensive for small businesses.",
+      "source_url": "https://www.reddit.com/r/procurement/comments/1qtyc84/anyone_else_constantly_pitched_expensive_tender/",
+      "observed_relative_age": "about 10 months as indexed on 2026-12-02",
+      "strength": "weak_anecdotal",
+      "purchase_intent": false
+    },
+    {
+      "kind": "user_generated_workaround",
+      "observed": "A developer built a search tool for Uruguay public purchases and describes official open data as difficult to read.",
+      "source_url": "https://www.reddit.com/r/uruguay/comments/1vhzgib/hice_un_buscador_de_las_compras_del_estado/",
+      "observed_relative_age": "about 3 months as indexed on 2026-12-02",
+      "strength": "weak_anecdotal_workaround",
+      "purchase_intent": false
+    },
+    {
+      "kind": "enterprise_problem_survey",
+      "observed": "GEP's 2026 report interviews procurement leaders at enterprises above USD 1bn annual spend; data quality is a key barrier to scaling AI, with 44% actively piloting and 17% reporting moderate-to-large deployment.",
+      "source_url": "https://www.gep.com/research-reports/2026-procurement-executive-insight-report",
+      "strength": "secondary_market_signal_not_target_validation",
+      "purchase_intent": false
+    },
+    {
+      "kind": "public_developer_request",
+      "observed": "GitHub issue search returned 3 title matches for 'tender dataset' (one open with zero comments) and 1 exact match for 'synthetic procurement data' (closed with zero comments; described as development fixtures). This is technical activity, not a paying market.",
+      "source_url": "https://github.com/AliSaeed090/procureops-ai/issues/6",
+      "strength": "weak_public_developer_signal",
+      "purchase_intent": false,
+      "search_observation_date": "2026-12-02"
+    }
+  ],
+  "competition_evidence": [
+    {
+      "name": "TenderInfo datasets",
+      "source_url": "https://www.tenderinfo.org/datasets",
+      "overlap": "tender data offered for analytics and buyer-demand discovery"
+    },
+    {
+      "name": "TenderScope AI",
+      "source_url": "https://tender-scope.sensifai.com/",
+      "overlap": "cross-portal procurement intelligence and tender matching"
+    },
+    {
+      "name": "OCP Data Registry / OpenTender",
+      "source_url": "https://data.open-contracting.org/en/search/",
+      "overlap": "free normalized public procurement datasets covering many jurisdictions"
+    },
+    {
+      "name": "Official World Bank Finances One dataset",
+      "source_url": "https://financesone.worldbank.org/d/DS00028",
+      "overlap": "free source data and API supplied by publisher"
+    },
+    {
+      "name": "Open-source synthetic procurement development fixtures",
+      "source_url": "https://github.com/AliSaeed090/procureops-ai/issues/6",
+      "overlap": "deterministic test data for vendor, purchase-order, receipt and invoice matching already implemented in a public project"
+    }
+  ],
+  "channel_options": [
+    {
+      "name": "Payhip + PayPal",
+      "monthly_fee_usd": 0,
+      "platform_fee": "5% per sale on free plan; PayPal Uruguay's published receiving fee is 5.40% + fixed fee for international commercial transactions at low monthly volume, before currency conversion/withdrawal charges",
+      "uruguay_status": "Payhip requires a connected processor; PayPal says Uruguay local-bank withdrawal is available but receiving is subject to a licensed local partner and account eligibility; user account not checked.",
+      "source_urls": [
+        "https://payhip.com/pricing",
+        "https://help.payhip.com/article/173-how-do-i-get-paid",
+        "https://www.paypal.com/uy/business/paypal-business-fees?locale.x=es_UY",
+        "https://www.paypal.com/uy/cshelp/article/how-do-i-withdraw-money-to-my-bank-account-help394?locale.x=en_UY"
+      ],
+      "activation": "blocked_until_user_authorizes_commercial_activity_and_regime_check"
+    },
+    {
+      "name": "Gumroad + PayPal",
+      "monthly_fee_usd": 0,
+      "platform_fee": "10% + USD 0.50 + payment-processing or PayPal fees for direct sales; 30% on Discover sales",
+      "uruguay_status": "Gumroad says creator payouts depend on country and PayPal ability; no account onboarding or payout test performed.",
+      "source_urls": [
+        "https://gumroad.com/help/article/66-gumroads-fees",
+        "https://gumroad.com/help/article/64-is-gumroad-for-me",
+        "https://gumroad.com/help/article/223-payoneer-and-gumroad"
+      ],
+      "activation": "blocked_until_user_authorizes_commercial_activity_and_regime_check"
+    },
+    {
+      "name": "Lemon Squeezy",
+      "status": "exclude_for_new_project",
+      "reason": "No longer accepting new sign-ups from 2026-11-16; winding down by 2027-03-31.",
+      "source_urls": [
+        "https://docs.lemonsqueezy.com/migration",
+        "https://docs.lemonsqueezy.com/help/getting-started/supported-countries"
+      ]
+    }
+  ],
+  "payment_processor_fee_sources": [
+    {
+      "provider": "PayPal Uruguay",
+      "international_commercial_receiving_fee": "5.40% + fixed fee for UY sellers at the published standard rate",
+      "eligibility_notes": "Merchant discount rate is conditional on PayPal approval; receiving requires a licensed local partner; account status not checked.",
+      "source_urls": [
+        "https://www.paypal.com/uy/business/paypal-business-fees?locale.x=es_UY",
+        "https://www.paypal.com/uy/cshelp/article/how-do-i-withdraw-money-to-my-bank-account-help394?locale.x=en_UY"
+      ]
+    }
+  ],
+  "commercial_evidence": {
+    "paid_pilots": 0,
+    "verified_sales": 0,
+    "qualified_buyers": 0,
+    "revenue_uyu": 0,
+    "rule": "Do not mass-produce or publish a commercial product until paid demand and positive net unit economics are evidenced."
+  }
+}

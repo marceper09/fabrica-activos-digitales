@@ -1,0 +1,23 @@
+{
+  "source": "World Bank Group Finances One",
+  "dataset_id": "DS00028",
+  "dataset_url": "https://financesone.worldbank.org/d/DS00028",
+  "api_url": "https://datacatalogapi.worldbank.org/dexapps/fone/api/apiservice",
+  "retrieved_at": "2026-12-03T01:10:47.632226+00:00",
+  "data_as_of": "2026-06-30",
+  "expected_rows_at_research": 4799,
+  "rows_retrieved": 4799,
+  "max_rows_configured": 5000,
+  "license": {
+    "metadata_url": "https://datacatalog.worldbank.org/search/dataset/0037582/corporate-procurement-contract-awards",
+    "license": "CC-BY-4.0",
+    "status": "verified_at_source",
+    "checked_at": "2026-12-03T01:10:42.839227+00:00",
+    "commercial_use_allowed_by_license": true,
+    "attribution_required": true
+  },
+  "attribution": "World Bank Group, Corporate Procurement Contract Awards, CC BY 4.0",
+  "file": "wbg_corporate_procurement_contract_awards.csv",
+  "sha256": "53054a5a8ce98735f811bd57e5832c58e8aa4ef07d8621313a6828ea3043f84a",
+  "commercial_publication": false
+}
