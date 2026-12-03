@@ -26,6 +26,8 @@ python -m agents.daily_runner
 
 Los productos se guardan en `outputs/` y los informes de cada ciclo en `reports/`. Cada ejecución usa un identificador UTC y escribe un manifiesto con hashes SHA-256. `market/market_evidence.json` separa hallazgos de mercado, evidencia de compradores, competencia y condiciones del canal de cobro.
 
+El corte público de 4.799 adjudicaciones se distribuye comprimido en `outputs/public_data/wbg_corporate_procurement_contract_awards.csv.gz`. El manifiesto adjunto registra la ficha oficial, la licencia CC BY 4.0 y el hash SHA-256 del CSV descomprimido.
+
 ## Límites y controles
 
 - No usa credenciales ni servicios pagos. Las APIs externas públicas permitidas son GitHub Search y World Bank Finances One.
