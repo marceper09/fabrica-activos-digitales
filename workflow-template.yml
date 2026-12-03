@@ -1,4 +1,4 @@
-# Template only. Installing a scheduled workflow would require a separate repo.
+# Reference copy. Active scheduled workflow: .github/workflows/daily.yml.
 name: daily-noncommercial-scout
 on:
   push:
@@ -22,8 +22,8 @@ jobs:
       group: daily-noncommercial-scout
       cancel-in-progress: true
     steps:
-      - uses: actions/checkout@v4
-      - uses: actions/setup-python@v5
+      - uses: actions/checkout@v7
+      - uses: actions/setup-python@v7
         with:
           python-version: '3.12'
       - run: python -m unittest discover -s tests -v
@@ -35,3 +35,4 @@ jobs:
       - name: Build local review prototype (manual refresh only)
         if: github.event_name == 'workflow_dispatch' && inputs.refresh_dataset
         run: python -m agents.software_factory
+
